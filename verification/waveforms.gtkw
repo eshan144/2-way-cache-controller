@@ -1,0 +1,59 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Wed Aug 26 17:44:57 2026
+[*]
+[dumpfile] "C:\Projects\twoway-cache-controller\verification\cache_waveform.vcd"
+[savefile] "C:\Projects\twoway-cache-controller\verification\waveforms.gtkw"
+[timestart] 285100
+[size] 1920 1057
+[pos] -191 -191
+*-14.715023 363700 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] cache_waveform_tb.
+[sst_width] 42
+[signals_width] 232
+[sst_expanded] 0
+[sst_vpaned_height] 314
+@28
+[color] 2
+cache_waveform_tb.dut.cpu_valid
+[color] 2
+cache_waveform_tb.dut.cpu_ready
+[color] 2
+cache_waveform_tb.dut.cpu_write
+@22
+[color] 2
+cache_waveform_tb.dut.cpu_addr[31:0]
+[color] 2
+cache_waveform_tb.dut.cpu_wdata[31:0]
+[color] 2
+cache_waveform_tb.dut.cpu_rdata[31:0]
+@28
+[color] 3
+cache_waveform_tb.dut.mem_write
+@22
+[color] 3
+cache_waveform_tb.dut.mem_addr[31:0]
+[color] 3
+cache_waveform_tb.dut.mem_wdata[255:0]
+[color] 3
+cache_waveform_tb.dut.mem_rdata[255:0]
+@28
+[color] 3
+cache_waveform_tb.dut.mem_ready
+[color] 3
+cache_waveform_tb.dut.mem_valid
+@22
+[color] 7
+cache_waveform_tb.dut.state[3:0]
+@28
+[color] 7
+cache_waveform_tb.dut.lru_way
+[color] 4
+cache_waveform_tb.dut.victim_valid
+[color] 4
+cache_waveform_tb.dut.victim_dirty
+@22
+[color] 4
+cache_waveform_tb.dut.victim_tag[19:0]
+[pattern_trace] 1
+[pattern_trace] 0
