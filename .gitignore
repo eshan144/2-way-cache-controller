@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.pyc
+.venv/
+
+*.vvp
+*.vcd
+
+cache_tb.out
+cache_waveform_tb.out
