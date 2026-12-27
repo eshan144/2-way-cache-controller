@@ -1,5 +1,7 @@
 # Two-Way Set-Associative Cache Controller
 
+[Verification tests (PDF)](cache_verification_tests.pdf) · [RTL](rtl/) · [Testbench](tb/)
+
 A 32-bit cache controller implemented in SystemVerilog, verified with deterministic and randomized testbenches.
 
 ## 1. Project Overview
